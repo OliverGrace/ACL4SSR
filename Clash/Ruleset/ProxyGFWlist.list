@@ -1,5 +1,5 @@
 # 内容：GFWList 黑名单
-# 数量：4425条
+# 数量：4428条
 DOMAIN-SUFFIX,*.pimg.tw
 DOMAIN-SUFFIX,*.sf.net
 DOMAIN-SUFFIX,*.tuzaijidi.com
@@ -1082,6 +1082,7 @@ DOMAIN-SUFFIX,eesti.ee
 DOMAIN-SUFFIX,eevpn.com
 DOMAIN-SUFFIX,efksoft.com
 DOMAIN-SUFFIX,efukt.com
+DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,eic-av.com
 DOMAIN-SUFFIX,eireinikotaerukai.com
 DOMAIN-SUFFIX,eksisozluk.com
@@ -2099,6 +2100,7 @@ DOMAIN-SUFFIX,itch.io
 DOMAIN-SUFFIX,itemfix.com
 DOMAIN-SUFFIX,itiger.com
 DOMAIN-SUFFIX,itigerup.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itshidden.com
 DOMAIN-SUFFIX,itweet.net
 DOMAIN-SUFFIX,iuhrdf.org
@@ -2669,6 +2671,7 @@ DOMAIN-SUFFIX,nfsc.press
 DOMAIN-SUFFIX,nfscofficial.com
 DOMAIN-SUFFIX,nftstorage.link
 DOMAIN-SUFFIX,nga.mil
+DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nhentai.net
 DOMAIN-SUFFIX,nic.cz.cc
 DOMAIN-SUFFIX,nic.gov
